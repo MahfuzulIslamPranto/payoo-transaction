@@ -30,7 +30,7 @@ document.getElementById('btn-add-money').addEventListener('click', function (eve
             const div = document.createElement('div');
             div.classList.add('bg-green-500', 'rounded-xl', 'p-2','mb-1');
             div.innerHTML = `
-                <h1 class="text-lg">Added Money to ${selectBank}</h1>
+                <h1 class="text-lg">Added Money from ${selectBank}</h1>
                 <h3>Amount: +${amount}$</h3>
                 <h3>Account Number: ${accountNumber}</h3>
             `
